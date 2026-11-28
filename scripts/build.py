@@ -84,7 +84,7 @@ def write_excel(rows, watch):
     wl = wb.create_sheet("监控名单")
     wl.append(["series_id","title","detail_url","enabled","notes","video_id","video_item_id","content_type","total_episodes"])
     for r in watch:
-        wl.append([r.get(k,"") for k in ["series_id","title","detail_url","enabled","notes","video_id","video_item_id","content_type"]])
+        wl.append([r.get(k,"") for k in ["series_id","title","detail_url","enabled","notes","video_id","video_item_id","content_type","total_episodes"]])
     log = wb.create_sheet("数据说明")
     for line in [
         ["说明","数值按输入文件原样记录；空值表示未获取，不代表为零。"],
