@@ -1,2 +1,2 @@
-series_id,title,detail_url,enabled,notes,video_id,video_item_id,content_type,total_episodes
-7706512994049461272,"末世求生，我和闺蜜变成猫抢疯了第二季",https://novelquickapp.com/s/llmngDKfUPs/,TRUE,"截图显示承诺总集数103；关联线索ID 7702088275946638361；用户提供分享页",7706512994049461272,7706513001481784344,motion_comic,103
+series_id,title,detail_url,enabled,notes,video_id,video_item_id,content_type,total_episodes,last_checked_date,public_data_status
+7706512994049461272,"末世求生，我和闺蜜变成猫抢疯了第二季",https://novelquickapp.com/s/llmngDKfUPs/,TRUE,"用户分享页ID已核对；103集来自用户截图。2026-11-28复核公开搜索：只找到未标注第二季的同名基础剧第三方页面，未找到可确认属于第二季的独立动态指标；未将其数据混入本剧。",7706512994049461272,7706513001481784344,motion_comic,103,2026-11-28,"未找到可核验的第二季公开动态数据"
