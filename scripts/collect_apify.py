@@ -38,11 +38,11 @@ def request_detail(token: str, entry: dict) -> dict:
         payload["series_id"] = sid
     else:
         payload["url"] = share_url
-    query = urllib.parse.urlencode({"token":token,"timeout":120,"format":"json","clean":"true"})
+    query = urllib.parse.urlencode({"timeout":120,"format":"json","clean":"true"})
     req = urllib.request.Request(
         API_BASE + "?" + query,
         data=json.dumps(payload).encode("utf-8"),
-        headers={"Content-Type":"application/json","Accept":"application/json","User-Agent":"hongguo-monitor/1.0"},
+        headers={"Content-Type":"application/json","Accept":"application/json","Authorization":"Bearer " + token,"User-Agent":"hongguo-monitor/1.0"},
         method="POST",
     )
     last_error = None
