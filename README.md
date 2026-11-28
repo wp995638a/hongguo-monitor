@@ -6,7 +6,7 @@
 
 V1 已有：数据录入模板、数据校验与趋势计算脚本、Excel 生成、静态网页、GitHub Actions 定时构建工作流。
 
-**第三方采集器已加入，但尚未启用：** `scripts/collect_apify.py` 使用 Apify 上的 SocialDataX Hongguo Actor 查询剧目详情。必须在 GitHub 仓库 Actions Secrets 中设置 `APIFY_API_TOKEN` 后，定时工作流才会执行真实采集；未设置时只构建网页，不会产生采集数据。第三方服务按成功结果计费，首次可使用其免费试用额度验证。
+**当前采用免费优先方案：** 已移除 Apify / SocialDataX 付费采集依赖，工作流不会读取或要求任何 API Token，也不会产生第三方采集费用。当前自动化仍只构建已有数据并发布；尚未验证到可稳定、合规且免费的红果公开动态指标接口，因此不会谎称已经自动采集播放量。
 
 真实播放量只接受独立、可核验的公开播放次数。热度不是播放量。未获取的字段留空。
 
@@ -56,6 +56,10 @@ series_id,title,detail_url,enabled,notes
 4. 发布网址：`https://wp995638a.github.io/hongguo-monitor/`。
 
 GitHub Actions 定时运行可能延迟。首次发布前需要在 Settings → Pages 选择 GitHub Actions。
+
+## 免费数据源与播放量限制
+
+公开 GitHub 项目 `wmefanit/hongguo-data` 的数据目录可用于补充剧名、题材、集数、上线日期等元数据；它不是每日播放量数据源。公开页面/SSR 只能在确认页面允许自动访问、robots.txt 和平台条款允许的范围内使用。当前未确认免费的公开来源能返回独立 `play_count`、热度、收藏、点赞及评论的每日快照，因此这些指标保持空值，绝不以热度代替播放量。若后续找到官方允许的免费数据接口，再加入采集器。
 
 ## 数据源接入原则
 
