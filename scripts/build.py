@@ -15,7 +15,7 @@ INPUT = ROOT / "data" / "daily_metrics.csv"
 WATCHLIST = ROOT / "config" / "watchlist.csv"
 SNAPSHOTS = ROOT / "data" / "snapshots"
 DOCS = ROOT / "docs"
-EXPORTS = ROOT / "exports"
+EXPORTS = DOCS / "exports"
 FIELDS = ["date","series_id","title","genre","release_date","episodes","heat",
           "favorites","likes","comments","play_count","board","rank","source_url","collected_at"]
 NUMERIC = {"episodes","heat","favorites","likes","comments","play_count","rank"}
